@@ -20,8 +20,8 @@
             <nav>
                 <img src="images/logo/Booki@3x.png" alt="Logo de Booki">
                 <div class="menu-nav">
-                    <a href="#">Hébergements</a>
-                    <a href="#">Activités</a>
+                    <a href="#ancre_hebergements">Hébergements</a>
+                    <a href="#ancre_activites">Activités</a>
                 </div>
             </nav> 
             <div class="interligne">
@@ -51,7 +51,7 @@
             <div class="hebergements-and-populaires">
                 <section class="hebergements">
                     <div>
-                        <h2 class="section-title">Hébergements à Marseille</h2>
+                        <h2 id="ancre_hebergements" class="section-title">Hébergements à Marseille</h2>
                     </div>
                     <div class="hebergements-cards">
                         <a href="#">
@@ -168,7 +168,7 @@
                                 </div>
                             </article>
                         </a>
-                        <p class="plus">Afficher plus</p>
+                        <a class="plus" href="#">Afficher plus</a>
                     </div>
                 </section>
                 <section class="populaires">
@@ -239,7 +239,7 @@
             </div>
                 <section class="act">
                     <div>
-                        <h2>Activités à Marseille</h2>
+                        <h2 id="ancre_activites">Activités à Marseille</h2>
                     </div>
                     <div class="act-cards">
                         <a href="#">
@@ -286,11 +286,29 @@
                 </section>
         </main>
         <footer>
-            <div>
-                <ul>
-                    <li><strong>A propos</strong></li>
-                    <li><a href="#">Fonctionnement du site</a></li>
-                </ul>
+            <div class="grid_list">
+                <div>
+                    <ul>
+                        <li><strong>À propos</strong></li>
+                        <li><a href="#">Fonctionnement du site</a></li>
+                        <li><a href="#">Conditions générales</a></li>
+                        <li><a href="#">Données et confidentialité</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                     <li><strong>Nos hébergements</strong></li>
+                        <li><a href="#">Charte qualité</a></li>
+                        <li><a href="#">Proposer votre hôtel</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <ul>
+                        <li><strong>Assistance</strong></li>
+                        <li><a href="#">Centre d'aide</a></li>
+                        <li><a href="#">Nous contacter</a></li>
+                    </ul>
+                </div>
             </div>
         </footer>
     </div>
