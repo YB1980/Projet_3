@@ -132,7 +132,7 @@ header input {
     border: 1px solid var(--main-bg-color);
 }
 
-header button {
+header .search {
     background-color: var(--main-color);
     color: #FFFFFF;
     font-weight: 700;
@@ -143,6 +143,22 @@ header button {
     border: 1px solid var(--main-color);
     border-radius: 0 15px 15px 0;
     cursor: pointer;
+}
+
+header .search2 {
+    background-color: var(--main-color);
+    width: 49px;
+    height: 49px;
+    border: 1px solid var(--main-color);
+    border-radius: 15px;
+    cursor: pointer;
+    box-shadow: 0px 4px 4px 0px #00000040;
+    display: none;
+}
+
+.search2 i {
+    color: white;
+    font-size: 17px;
 }
 
 .position {
@@ -169,6 +185,12 @@ header button {
     gap: 15px;
 }
 
+.flex-button {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
 .flex-filtres i {
     font-size: 22px;
 }
@@ -182,6 +204,9 @@ header button {
     gap: 10px;
     border-radius: 25px;
     border: 2px solid #D9D9D9;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: white;
 }
 
 .filtre2 {
@@ -193,6 +218,9 @@ header button {
     gap: 10px;
     border-radius: 25px;
     border: 2px solid #D9D9D9;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: white;
 }
 
 .filtre3 {
@@ -204,6 +232,9 @@ header button {
     gap: 10px;
     border-radius: 25px;
     border: 2px solid #D9D9D9;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: white;
 }
 
 .filtre4 {
@@ -215,6 +246,9 @@ header button {
     gap: 10px;
     border-radius: 25px;
     border: 2px solid #D9D9D9;
+    font-size: 17px;
+    font-weight: 700;
+    background-color: white;
 }
 
 .hover:hover {
@@ -237,8 +271,13 @@ header button {
     width: 24px;
     height: 24px;
     border: 1px solid #D9D9D9;
-    border-radius: 22px;
+    border-radius: 50%;
     font-size: 11px;
+}
+
+.flex-info p {
+    margin: 0;
+    
 }
 
 /****** Hebergements And Populaires ***********/
@@ -381,6 +420,11 @@ header button {
 .act-cards .card-content {
     height: 59px;
     padding-left: 19px;
+    align-content: center;
+}
+
+.act-cards .card-content .card-title {
+    margin: auto;
 }
 
 /****** Footer ***********/
@@ -406,14 +450,53 @@ footer li {
 /****** Media queries ***********/
 /* Medium devices (tablets, less/equal than 1024px) */
 @media (max-width: 1023.9px) {
+    /****** Filtres et info ***********/
+    .flex-filtres {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 20px;
+        gap: 0;
+    }
+
+    .flex-button {
+        gap: 13px;
+    }
+
+    .filtre1 {
+        width: 169px;
+    }
+
+    .filtre2 {
+        width: 130px;
+    }
+
+    .filtre4 {
+        width: 160px;
+    }
+
+    .flex-button .hover {
+        font-size: 16px;
+    }
+    
+    /****** Hebergements And Populaires ***********/
     .hebergements-and-populaires {
         flex-direction: column;
     }
 
+    /****** Hebergements ***********/
     .hebergements {
         width: 100%;
     }
+    
+    .hebergements-cards .card-title {
+        font-size: 14px;
+    }
 
+    .hebergements-cards .card-subtitle {
+        font-size: 13px;
+    }
+    
+    /****** Populaires ***********/
     .populaires {
         width: 100%;
         margin-top: 50px;
@@ -426,7 +509,11 @@ footer li {
     }
 
     .populaires-cards a {
-        width: 30%;
+        width: 32%;
+    }
+
+    .populaires-cards .card{
+        margin-top: 20px;
     }
 
     .populaires-cards .card-title {
@@ -436,9 +523,203 @@ footer li {
     .populaires-cards .card-subtitle {
         font-size: 13px;
     }
+    /****** Activités ***********/
+    .act-cards .card {
+        height: 260px;
+    }
+
+    .act-cards img {
+        height: 200px;
+    }
 }
 
 /* Small devices (phones, less than 768px) */
-@media (max-width: 767.98px) {
-    /* ... */
+@media (max-width: 767.9px) {
+    /****** General ***********/
+    .main-container {
+        padding: 0;
+    }
+
+    h1 {
+        margin-bottom: 0;
+    }
+
+    /****** Nav ***********/
+    nav {
+        flex-direction: column;
+        height: 115px;
+    }
+
+    nav img {
+        padding: 30px;
+    }
+
+    .menu-nav {
+        width: 100%;
+        justify-content: space-around;
+        gap: 0;
+    }
+    
+    .menu-nav a {
+        padding-top: 0;
+        width: 50%;
+        text-align: center;
+        border-top: none;
+        border-bottom: 2px solid #F2F2F2;
+    }
+
+    .menu-nav a:hover {
+        border-bottom: 2px solid var(--main-color);
+    }
+
+    .interligne {
+        line-height: normal;
+        padding-left: 20px;
+    }
+
+    .interligne p {
+        margin-top: 8px;
+    }
+
+    .flex-recherche {
+        padding-left: 20px;
+    }
+
+    header .search2 {
+    display: initial;
+    position: relative;
+    right: 15px;
+    }
+
+    header .search {
+    display: none; 
+    }
+
+    header input {
+        width: 198px;
+    }
+
+    /****** Filtres et info ***********/
+    .flex-filtres {
+        padding-left: 20px;
+    }
+
+    .flex-button {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+
+    .flex-button .hover {
+        width: 134px;
+        font-size: 14px;
+        justify-content: left;
+        padding-left: 9px;
+    }
+
+    .flex-info {
+        margin-bottom: 0;
+        padding-left: 20px;
+    }
+
+    .filtre1 i {
+        font-size: 18px;
+    }
+
+    .filtre3 i {
+        font-size: 20px;
+    }
+
+    .filtre4 i {
+        font-size: 17px;
+    }
+
+    /****** Hebergements And Populaires ***********/
+    .hebergements-and-populaires {
+        flex-direction: column-reverse;
+    }
+
+    .hebergements-and-populaires section {
+        border-radius: 0;
+        padding: 20px;
+    }
+    
+    /****** Populaires ***********/
+    .populaires {
+        margin-top: 40px;
+    }
+
+    .populaires .section-title {
+        margin-top: 10px;
+    }
+
+    .populaires-cards {
+        flex-direction: column;
+        padding-bottom: 10px;
+    }
+
+    .populaires-cards a {
+        width: 100%;
+    }
+
+    .populaires-cards .card {
+        margin-top: 15px;
+    }
+
+    .populaires-cards .card-title {
+        font-size: 16px;
+    }
+
+    .populaires-cards .card-subtitle {
+        font-size: 14px;
+    }
+
+    /****** Hebergements ***********/
+    .hebergements {
+        background: content-box;
+    }
+
+    .hebergements .section-title {
+        background-color: white;
+        padding-bottom: 15px;
+        padding-top: 15px;
+    }
+    
+    .hebergements-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        background-color: white;
+        margin: 0;
+    }
+
+    .hebergements-cards .card-title {
+        font-size: 16px;
+    }
+
+    .hebergements-cards .card-subtitle {
+        font-size: 14px;
+    }
+
+    /****** Activités ***********/
+    .act-cards {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .act-cards img {
+        height: 140px;
+    }
+
+    .act-cards .card {
+        height: 200px;
+    }
+
+    /****** Footer ***********/
+    .grid_list {
+        grid-template-columns: 1fr;
+    }
+
+    footer ul {
+        padding-left: 20px;
+    }
 }
